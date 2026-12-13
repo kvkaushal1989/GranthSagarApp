@@ -1,0 +1,64 @@
+{
+  "id": "mahabharata",
+  "title": "Mahabharata",
+  "sub": "महाभारतम्",
+  "sections": [
+    {
+      "title": "Adi Parva · Invocation",
+      "verses": [
+        {
+          "ref": "MBH 1.1.1",
+          "sa": "नारायणं नमस्कृत्य नरं चैव नरोत्तमम् ।\nदेवीं सरस्वतीं व्यासं ततो जयमुदीरयेत् ॥",
+          "tr": "nārāyaṇaṃ namaskṛtya naraṃ caiva narottamam\ndevīṃ sarasvatīṃ vyāsaṃ tato jayam udīrayet",
+          "en": "Having bowed down to Narayana, and to Nara the most exalted male being,\nand also to the goddess Saraswati, and to Vyasa, must the word Jaya be uttered.\n\n[Sample translation by K.M. Ganguli (public domain) — marked for review by a Sanskrit scholar.]"
+        },
+        {
+          "ref": "MBH 1.1.20",
+          "sa": "आद्यं पुरुषमीशानं पुरुहूतं पुरुष्टुतम् ।\nऋतमेकाक्षरं ब्रह्म व्यक्ताव्यक्तं सनातनम् ॥",
+          "tr": "ādyaṃ puruṣam īśānaṃ puruhūtaṃ puruṣṭutam\nṛtam ekākṣaraṃ brahma vyaktāvyaktaṃ sanātanam",
+          "en": "The primeval Being, the Lord, invoked by many and praised by many,\nthe true, one-syllabled Brahma, manifest and unmanifest, eternal.\n\n[Sample translation by K.M. Ganguli (public domain) — marked for review by a Sanskrit scholar.]"
+        }
+      ]
+    },
+    {
+      "title": "Bhishma Parva · Bhagavad Gita",
+      "verses": [
+        {
+          "ref": "GITA 2.47",
+          "sa": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन ।\nमा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि ॥",
+          "tr": "karmaṇy evādhikāras te mā phaleṣu kadācana\nmā karma-phala-hetur bhūr mā te saṅgo 'stv akarmaṇi",
+          "en": "Thy right is to work only, but never to the fruits thereof.\nLet not the fruit of action be thy object, nor let thy attachment be to inaction.\n\n[Sample translation by K.M. Ganguli (public domain) — marked for review by a Sanskrit scholar.]"
+        },
+        {
+          "ref": "GITA 2.48",
+          "sa": "योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय ।\nसिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते ॥",
+          "tr": "yoga-sthaḥ kuru karmāṇi saṅgaṃ tyaktvā dhanañjaya\nsiddhy-asiddhyoḥ samo bhūtvā samatvaṃ yoga ucyate",
+          "en": "Steadfast in devotion, O Dhananjaya, perform actions, casting off attachment\nand remaining equal in success and failure; evenness of mind is called Yoga.\n\n[Sample translation by K.M. Ganguli (public domain) — marked for review by a Sanskrit scholar.]"
+        },
+        {
+          "ref": "GITA 4.7",
+          "sa": "यदा यदा हि धर्मस्य ग्लानिर्भवति भारत ।\nअभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम् ॥",
+          "tr": "yadā yadā hi dharmasya glānir bhavati bhārata\nabhyutthānam adharmasya tadātmānaṃ sṛjāmy aham",
+          "en": "Whenever, O Bharata, there is a decline of virtue\nand an uprising of unrighteousness, then I create Myself.\n\n[Sample translation by K.M. Ganguli (public domain) — marked for review by a Sanskrit scholar.]"
+        }
+      ]
+    },
+    {
+      "title": "Shanti Parva · On Truth and Duty",
+      "verses": [
+        {
+          "ref": "MBH 12.162.4",
+          "sa": "सत्यमेकमहं मन्ये सर्वधर्मप्रवर्तकम् ।\nसत्ये प्रतिष्ठिता वेदाः सत्ये लोकः प्रतिष्ठितः ॥",
+          "tr": "satyam ekam ahaṃ manye sarva-dharma-pravartakam\nsatye pratiṣṭhitā vedāḥ satye lokaḥ pratiṣṭhitaḥ",
+          "en": "Truth alone I hold to be the source of all righteousness.\nThe Vedas rest upon truth, and the world itself is established on truth.\n\n[Sample translation adapted from K.M. Ganguli (public domain) — marked for review by a Sanskrit scholar.]"
+        },
+        {
+          "ref": "MBH 12.162.5",
+          "sa": "सत्येन वायुः पवति सत्येन तपते रविः ।\nसत्येन चाग्निर्दहति स्वर्गः सत्ये प्रतिष्ठितः ॥",
+          "tr": "satyena vāyuḥ pavati satyena tapate raviḥ\nsatyena cāgnir dahati svargaḥ satye pratiṣṭhitaḥ",
+          "en": "Through truth the wind blows, through truth the sun gives heat,\nthrough truth fire burns, and heaven itself is established upon truth.\n\n[Sample translation adapted from K.M. Ganguli (public domain) — marked for review by a Sanskrit scholar.]"
+        }
+      ]
+    }
+  ]
+}

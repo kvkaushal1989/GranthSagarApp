@@ -1,0 +1,64 @@
+{
+  "id": "rigveda",
+  "title": "Rig Veda",
+  "sub": "ऋग्वेदः",
+  "sections": [
+    {
+      "title": "Mandala 1 · Hymn to Agni",
+      "verses": [
+        {
+          "ref": "RV 1.1.1",
+          "sa": "अग्निमीळे पुरोहितं यज्ञस्य देवमृत्विजम् ।\nहोतारं रत्नधातमम् ॥",
+          "tr": "agnim īḷe purohitaṃ yajñasya devam ṛtvijam\nhotāraṃ ratnadhātamam",
+          "en": "I laud Agni, the chosen Priest, God, minister of sacrifice,\nthe hotar, lavishest of wealth.\n\n[Sample translation by R.T.H. Griffith (public domain) — marked for review by a Sanskrit scholar.]"
+        },
+        {
+          "ref": "RV 1.1.2",
+          "sa": "अग्निः पूर्वेभिरृषिभिरीड्यो नूतनैरुत ।\nस देवाँ एह वक्षति ॥",
+          "tr": "agniḥ pūrvebhir ṛṣibhir īḍyo nūtanair uta\nsa devām̐ eha vakṣati",
+          "en": "Worthy is Agni to be praised by living as by ancient seers.\nHe shall bring hitherward the Gods.\n\n[Sample translation by R.T.H. Griffith (public domain) — marked for review by a Sanskrit scholar.]"
+        },
+        {
+          "ref": "RV 1.1.3",
+          "sa": "अग्निना रयिमश्नवत् पोषमेव दिवेदिवे ।\nयशसं वीरवत्तमम् ॥",
+          "tr": "agninā rayim aśnavat poṣam eva dive-dive\nyaśasaṃ vīravattamam",
+          "en": "Through Agni man obtaineth wealth, yea, plenty waxing day by day,\nmost rich in heroes, glorious.\n\n[Sample translation by R.T.H. Griffith (public domain) — marked for review by a Sanskrit scholar.]"
+        }
+      ]
+    },
+    {
+      "title": "Mandala 3 · Gayatri Hymn",
+      "verses": [
+        {
+          "ref": "RV 3.62.10",
+          "sa": "तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि ।\nधियो यो नः प्रचोदयात् ॥",
+          "tr": "tat savitur vareṇyaṃ bhargo devasya dhīmahi\ndhiyo yo naḥ pracodayāt",
+          "en": "May we attain that excellent glory of Savitar the God:\nso may He stimulate our prayers.\n\n[Sample translation by R.T.H. Griffith (public domain) — marked for review by a Sanskrit scholar.]"
+        },
+        {
+          "ref": "RV 3.62.11",
+          "sa": "देवस्य सवितुर्वयं वाजयन्तः पुरन्ध्या ।\nभगस्य रातिमीमहे ॥",
+          "tr": "devasya savitur vayaṃ vājayantaḥ purandhyā\nbhagasya rātim īmahe",
+          "en": "With understanding, earnest to win booty, we implore the gift\nof Savitar the God, of Bhaga.\n\n[Sample translation by R.T.H. Griffith (public domain) — marked for review by a Sanskrit scholar.]"
+        }
+      ]
+    },
+    {
+      "title": "Mandala 10 · Hymn of Creation",
+      "verses": [
+        {
+          "ref": "RV 10.129.1",
+          "sa": "नासदासीन्नो सदासीत्तदानीं नासीद्रजो नो व्योमा परो यत् ।\nकिमावरीवः कुह कस्य शर्मन्नम्भः किमासीद्गहनं गभीरम् ॥",
+          "tr": "nāsad āsīn no sad āsīt tadānīṃ nāsīd rajo no vyomā paro yat\nkim āvarīvaḥ kuha kasya śarmann ambhaḥ kim āsīd gahanaṃ gabhīram",
+          "en": "Then was not non-existent nor existent: there was no realm of air, no sky beyond it.\nWhat covered in, and where? and what gave shelter? Was water there, unfathomed depth of water?\n\n[Sample translation by R.T.H. Griffith (public domain) — marked for review by a Sanskrit scholar.]"
+        },
+        {
+          "ref": "RV 10.129.2",
+          "sa": "न मृत्युरासीदमृतं न तर्हि न रात्र्या अह्न आसीत्प्रकेतः ।\nआनीदवातं स्वधया तदेकं तस्माद्धान्यन्न परः किं चनास ॥",
+          "tr": "na mṛtyur āsīd amṛtaṃ na tarhi na rātryā ahna āsīt praketaḥ\nānīd avātaṃ svadhayā tad ekaṃ tasmād dhānyan na paraḥ kiṃ canāsa",
+          "en": "Death was not then, nor was there aught immortal: no sign was there, the day's and night's divider.\nThat One Thing, breathless, breathed by its own nature: apart from it was nothing whatsoever.\n\n[Sample translation by R.T.H. Griffith (public domain) — marked for review by a Sanskrit scholar.]"
+        }
+      ]
+    }
+  ]
+}

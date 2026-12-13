@@ -1,0 +1,41 @@
+{
+  "id": "samaveda",
+  "title": "Sama Veda",
+  "sub": "सामवेदः",
+  "sections": [
+    {
+      "title": "Prapathaka 1 · Chants to Agni",
+      "verses": [
+        {
+          "ref": "SV 1.1",
+          "sa": "अग्न आ याहि वीतये गृणानो हव्यदातये ।\nनि होता सत्सि बर्हिषि ॥",
+          "tr": "agna ā yāhi vītaye gṛṇāno havyadātaye\nni hotā satsi barhiṣi",
+          "en": "Come, Agni, praised with song, to feast and sacrificial offering:\nsit as Hotar on the holy grass.\n\n[Sample translation by R.T.H. Griffith (public domain) — marked for review by a Sanskrit scholar.]"
+        },
+        {
+          "ref": "SV 1.2",
+          "sa": "त्वमग्ने यज्ञानां होता विश्वेषां हितः ।\nदेवेभिर्मानुषे जने ॥",
+          "tr": "tvam agne yajñānāṃ hotā viśveṣāṃ hitaḥ\ndevebhir mānuṣe jane",
+          "en": "O Agni, thou hast been ordained Hotar of every sacrifice,\nby Gods, among the race of men.\n\n[Sample translation by R.T.H. Griffith (public domain) — marked for review by a Sanskrit scholar.]"
+        }
+      ]
+    },
+    {
+      "title": "Prapathaka 2 · Chants to Indra",
+      "verses": [
+        {
+          "ref": "SV 2.1",
+          "sa": "इन्द्रमिद्गाथिनो बृहदिन्द्रमर्केभिरर्किणः ।\nइन्द्रं वाणीरनूषत ॥",
+          "tr": "indram id gāthino bṛhad indram arkebhir arkiṇaḥ\nindraṃ vāṇīr anūṣata",
+          "en": "To Indra sing the singers forth a lofty song, to Indra praise;\nvoices have glorified Indra.\n\n[Sample translation by R.T.H. Griffith (public domain) — marked for review by a Sanskrit scholar.]"
+        },
+        {
+          "ref": "SV 2.2",
+          "sa": "आ त्वा वहन्तु हरयो वृषणं सोमपीतये ।\nइन्द्र त्वा सूरचक्षसः ॥",
+          "tr": "ā tvā vahantu harayo vṛṣaṇaṃ somapītaye\nindra tvā sūracakṣasaḥ",
+          "en": "Hither let thy bay steeds bring thee, vigorous, to drink the Soma juice,\nO Indra, steeds with sun-bright eyes.\n\n[Sample translation by R.T.H. Griffith (public domain) — marked for review by a Sanskrit scholar.]"
+        }
+      ]
+    }
+  ]
+}

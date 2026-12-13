@@ -1,0 +1,58 @@
+{
+  "id": "yajurveda",
+  "title": "Yajur Veda",
+  "sub": "यजुर्वेदः",
+  "sections": [
+    {
+      "title": "Adhyaya 1 · Opening Sacrificial Formulas",
+      "verses": [
+        {
+          "ref": "VS 1.1",
+          "sa": "इषे त्वोर्जे त्वा वायव स्थ देवो वः सविता प्रार्पयतु श्रेष्ठतमाय कर्मणे ।",
+          "tr": "iṣe tvorje tvā vāyava stha devo vaḥ savitā prārpayatu śreṣṭhatamāya karmaṇe",
+          "en": "Thee for food, thee for vigour! Ye are breezes; may Savitar the God urge you forward to the noblest work.\n\n[Sample translation by R.T.H. Griffith (public domain) — marked for review by a Sanskrit scholar.]"
+        },
+        {
+          "ref": "VS 1.5",
+          "sa": "अग्ने व्रतपते व्रतं चरिष्यामि तच्छकेयं तन्मे राध्यताम् ।\nइदमहमनृतात्सत्यमुपैमि ॥",
+          "tr": "agne vratapate vrataṃ cariṣyāmi tac chakeyaṃ tan me rādhyatām\nidam aham anṛtāt satyam upaimi",
+          "en": "O Agni, Lord of Vows, I will keep my vow; may I have strength thereto; may it prosper with me.\nHere do I pass from untruth unto truth.\n\n[Sample translation by R.T.H. Griffith (public domain) — marked for review by a Sanskrit scholar.]"
+        }
+      ]
+    },
+    {
+      "title": "Adhyaya 36 · Invocation for Peace",
+      "verses": [
+        {
+          "ref": "VS 36.3",
+          "sa": "भूर्भुवः स्वः । तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि ।\nधियो यो नः प्रचोदयात् ॥",
+          "tr": "bhūr bhuvaḥ svaḥ\ntat savitur vareṇyaṃ bhargo devasya dhīmahi\ndhiyo yo naḥ pracodayāt",
+          "en": "Earth! Air! Heaven! May we attain that excellent glory of Savitar the God:\nso may He stimulate our prayers.\n\n[Sample translation by R.T.H. Griffith (public domain) — marked for review by a Sanskrit scholar.]"
+        },
+        {
+          "ref": "VS 36.17",
+          "sa": "द्यौः शान्तिरन्तरिक्षं शान्तिः पृथिवी शान्तिरापः शान्तिरोषधयः शान्तिः ।\nवनस्पतयः शान्तिर्विश्वे देवाः शान्तिर्ब्रह्म शान्तिः सर्वं शान्तिः शान्तिरेव शान्तिः सा मा शान्तिरेधि ॥",
+          "tr": "dyauḥ śāntir antarikṣaṃ śāntiḥ pṛthivī śāntir āpaḥ śāntir oṣadhayaḥ śāntiḥ\nvanaspatayaḥ śāntir viśve devāḥ śāntir brahma śāntiḥ sarvaṃ śāntiḥ śāntir eva śāntiḥ sā mā śāntir edhi",
+          "en": "To the sky be peace, to the mid-air peace, to the earth peace, to the waters peace, to the plants peace,\nto the trees peace, to all the Gods peace, to Brahma peace, to all things peace, peace itself be peace—may that peace come unto me.\n\n[Sample translation by R.T.H. Griffith (public domain) — marked for review by a Sanskrit scholar.]"
+        }
+      ]
+    },
+    {
+      "title": "Adhyaya 40 · Isha Upanishad",
+      "verses": [
+        {
+          "ref": "VS 40.1",
+          "sa": "ईशा वास्यमिदं सर्वं यत्किञ्च जगत्यां जगत् ।\nतेन त्यक्तेन भुञ्जीथा मा गृधः कस्य स्विद्धनम् ॥",
+          "tr": "īśā vāsyam idaṃ sarvaṃ yat kiñca jagatyāṃ jagat\ntena tyaktena bhuñjīthā mā gṛdhaḥ kasya svid dhanam",
+          "en": "Enveloped by the Lord must be This All—each thing that moves on earth.\nWith that renounced enjoy thyself. Covet no wealth of any man.\n\n[Sample translation by R.T.H. Griffith (public domain) — marked for review by a Sanskrit scholar.]"
+        },
+        {
+          "ref": "VS 40.2",
+          "sa": "कुर्वन्नेवेह कर्माणि जिजीविषेच्छतं समाः ।\nएवं त्वयि नान्यथेतोऽस्ति न कर्म लिप्यते नरे ॥",
+          "tr": "kurvann eveha karmāṇi jijīviṣec chataṃ samāḥ\nevaṃ tvayi nānyatheto 'sti na karma lipyate nare",
+          "en": "Doing indeed works here, let one desire to live a hundred years.\nThus on thee—and not otherwise than this—action clings not to the man.\n\n[Sample translation by R.T.H. Griffith (public domain) — marked for review by a Sanskrit scholar.]"
+        }
+      ]
+    }
+  ]
+}

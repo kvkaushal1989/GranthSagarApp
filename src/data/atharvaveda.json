@@ -1,0 +1,58 @@
+{
+  "id": "atharvaveda",
+  "title": "Atharva Veda",
+  "sub": "अथर्ववेदः",
+  "sections": [
+    {
+      "title": "Kanda 1 · Hymn to Sacred Wisdom",
+      "verses": [
+        {
+          "ref": "AV 1.1.1",
+          "sa": "ये त्रिषप्ताः परियन्ति विश्वा रूपाणि बिभ्रतः ।\nवाचस्पतिर्बला तेषां तन्वो अद्य दधातु मे ॥",
+          "tr": "ye triṣaptāḥ pariyanti viśvā rūpāṇi bibhrataḥ\nvācaspatir balā teṣāṃ tanvo adya dadhātu me",
+          "en": "The thrice-seven that go around, wearing all forms and shapes:\nmay the Lord of Speech today assign their powers to my body.\n\n[Sample translation by R.T.H. Griffith (public domain) — marked for review by a Sanskrit scholar.]"
+        },
+        {
+          "ref": "AV 1.1.2",
+          "sa": "पुनरेहि वचस्पते देवेन मनसा सह ।\nवसोष्पते नि रमय मय्येवास्तु मयि श्रुतम् ॥",
+          "tr": "punar ehi vacaspate devena manasā saha\nvasoṣpate ni ramaya mayy evāstu mayi śrutam",
+          "en": "Come back again, O Lord of Speech, together with the godly mind:\nLord of wealth, abide with me; in me alone be sacred lore.\n\n[Sample translation by R.T.H. Griffith (public domain) — marked for review by a Sanskrit scholar.]"
+        }
+      ]
+    },
+    {
+      "title": "Kanda 12 · Hymn to the Earth",
+      "verses": [
+        {
+          "ref": "AV 12.1.1",
+          "sa": "सत्यं बृहदृतमुग्रं दीक्षा तपो ब्रह्म यज्ञः पृथिवीं धारयन्ति ।\nसा नो भूतस्य भव्यस्य पत्न्युरुं लोकं पृथिवी नः कृणोतु ॥",
+          "tr": "satyaṃ bṛhad ṛtam ugraṃ dīkṣā tapo brahma yajñaḥ pṛthivīṃ dhārayanti\nsā no bhūtasya bhavyasya patny uruṃ lokaṃ pṛthivī naḥ kṛṇotu",
+          "en": "Truth, high and potent Law, the Consecrating Rite, Fervour, Brahma, and Sacrifice uphold the Earth.\nMay she, the Queen of all that is and is to be, make a wide space for us.\n\n[Sample translation by R.T.H. Griffith (public domain) — marked for review by a Sanskrit scholar.]"
+        },
+        {
+          "ref": "AV 12.1.12",
+          "sa": "माता भूमिः पुत्रो अहं पृथिव्याः ।\nपर्जन्यः पिता स उ नः पिपर्तु ॥",
+          "tr": "mātā bhūmiḥ putro ahaṃ pṛthivyāḥ\nparjanyaḥ pitā sa u naḥ pipartu",
+          "en": "The Earth is mother, and I am the son of Earth:\nParjanya is our father; may he nourish us.\n\n[Sample translation by R.T.H. Griffith (public domain) — marked for review by a Sanskrit scholar.]"
+        }
+      ]
+    },
+    {
+      "title": "Kanda 19 · Prayer for Universal Peace",
+      "verses": [
+        {
+          "ref": "AV 19.9.1",
+          "sa": "शान्ता द्यौः शान्ता पृथिवी शान्तमिदमुर्वन्तरिक्षम् ।\nशान्ता उदन्वतीरापः शान्ता नः सन्तु ओषधीः ॥",
+          "tr": "śāntā dyauḥ śāntā pṛthivī śāntam idam urv antarikṣam\nśāntā udanvatīr āpaḥ śāntā naḥ santu oṣadhīḥ",
+          "en": "Peaceful be heaven, peaceful be earth, peaceful this wide mid-air:\npeaceful be the surging waters, peaceful be the plants for us.\n\n[Sample translation by R.T.H. Griffith (public domain) — marked for review by a Sanskrit scholar.]"
+        },
+        {
+          "ref": "AV 19.9.14",
+          "sa": "पृथिवी शान्तिरन्तरिक्षं शान्तिर्द्यौः शान्तिरापः शान्तिरोषधयः शान्तिः ।\nतेन शान्तेन सर्वशान्तेन मह्यं द्विपदे चतुष्पदे च शान्तिं करोमि ॥",
+          "tr": "pṛthivī śāntir antarikṣaṃ śāntir dyauḥ śāntir āpaḥ śāntir oṣadhayaḥ śāntiḥ\ntena śāntena sarvaśāntena mahyaṃ dvipade catuṣpade ca śāntiṃ karomi",
+          "en": "Peace be to earth, peace to the mid-air, peace to heaven, peace to the waters, peace to the herbs:\nwith that all-soothing peace I make peace for myself, for two-footed and four-footed creatures.\n\n[Sample translation by R.T.H. Griffith (public domain) — marked for review by a Sanskrit scholar.]"
+        }
+      ]
+    }
+  ]
+}
